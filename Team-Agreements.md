@@ -24,13 +24,18 @@ Jona Brown
 #### Teams:
 
 Team 1: Combat Engine 
-
+- Jona
+- Chaz
+- 
 
 Team 2: Scene Development
-
+- Ben (Flex)
+- Q
+- Joshua
 
 Team 3: Enemy/Shop
-
+- Miriam
+- Joel (Flex)
 
 Team 4: Dynamics (FLEX?)
 
