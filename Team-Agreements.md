@@ -1,6 +1,6 @@
-Project Prep # 1
+## Project Prep # 1
 
-Group Members:
+####Group Members:
 
 Ben Arno
 
@@ -21,7 +21,7 @@ Benjamin Ibarra
 Jona Brown 
 
 ---------
-Teams:
+#### Teams:
 
 Team 1: Combat Engine 
 
@@ -74,13 +74,13 @@ C# -
 Unity - 
 
 ---------
-How can you best utilize these strengths? In which professional competencies do you each want to develop greater strength?
+**How can you best utilize these strengths? In which professional competencies do you each want to develop greater strength?**
 
 Dividing projects based on our strengths in each area.
 
 For professional competencies, we can divide up our strengths to suit each member of the team. If someone is struggling with a specific topic, or wants to learn more about one - pair them with a member in the group who is confident in the topic.
 
-Knowing that every person in your team needs to understand all aspects of the project, how do you plan to approach the day-to-day work?
+**Knowing that every person in your team needs to understand all aspects of the project, how do you plan to approach the day-to-day work?**
 
 Team meetups, meeting back up throughout the day.
 
@@ -91,19 +91,19 @@ Team meetups, meeting back up throughout the day.
 
 5PM: Evening check-in PUSH PARTY!!!
 ---------
-Conflict Plan
+**Conflict Plan**
 
-What will be your group’s process to resolve conflict, when it arises?
+**What will be your group’s process to resolve conflict, when it arises?**
 
 Discuss with team members about particular disagreements.
 
 Escalate to John or Ed
 
-What will your team do if one person is taking over the project and not letting the other members contribute?
+**What will your team do if one person is taking over the project and not letting the other members contribute?**
 
 Refer to problem #1 of the conflict plan. Group intervention!
 
-How will you approach each other and the challenges of the project knowing that it is impossible for all members to be at the exact same place in understanding and skill level?
+**How will you approach each other and the challenges of the project knowing that it is impossible for all members to be at the exact same place in understanding and skill level?**
 
 Treat each challenge with respect to the other member. We will also be working in groups of 2, with each member having differing strengths and weaknesses to balance out the workload.
 
@@ -115,7 +115,7 @@ How and when will you escalate the conflict if your resolution attempts are unsu
 
 Go to the instructor about the issue and explain. Have all group members present.
 ---------
-Communication plan
+**Communication plan**
 
 What hours will you be available to communicate? How will you communicate after hours and on the weekend?
 
@@ -129,7 +129,7 @@ Discord will be the main source of communication.
 
 Interpretive dance.
 
-How often will you take breaks?
+**How often will you take breaks?**
 
 When you need to.
 
@@ -145,21 +145,21 @@ Bring up issues earlier in the problem rather than waiting until the end of day.
 
 Don't be afraid to take a break on a specific problem.
 
-What is your strategy for ensuring everyone’s voice is heard?
+**What is your strategy for ensuring everyone’s voice is heard?**
 
 Meetings in morning and evening to address all concerns from everyone.
 
-How will you ensure that you are creating a safe environment where everyone feels comfortable speaking up?
+**How will you ensure that you are creating a safe environment where everyone feels comfortable speaking up?**
 
 Encourage team members to share their ideas.
 
 Have a helpful mindset, attempt to not be negative with your outlook, and work as a team.
 
-How will you identify tasks, assign tasks, know when they are complete, and manage work in general?
+**How will you identify tasks, assign tasks, know when they are complete, and manage work in general?**
 
 Keeping accountability through Trello will be the primary manner of communication with work.
 
-What project management tool will be used?
+**What project management tool will be used?**
 
 GitHub Projects
 
@@ -169,11 +169,11 @@ Trello
 
 Git Process
 
-What components of your project will live on GitHub?
+**What components of your project will live on GitHub?**
 
 Everything but the project management tool and the server, all of it!!
 
-What is your Git flow?
+**What is your Git flow?**
 
 Everybody will clone a staging repo.
 
@@ -183,14 +183,14 @@ At EOD, all will push to GitHub, attempt to merge, resolve conflicts if any, mak
 
 Republish for sanity check.
 
-How often will you merge?
+**How often will you merge?**
 
 Start of every meeting.
 
-How will you communicate that it’s time to merge?
+**How will you communicate that it’s time to merge?**
 
 Have a set time.
 
-Who merges PRs?
+**Who merges PRs?**
 
 Anyone, as we will all be in a groups together.
