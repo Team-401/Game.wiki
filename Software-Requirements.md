@@ -1,2 +1,0 @@
-- Visual Studio 2019
-- Unity 2019
