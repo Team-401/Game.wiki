@@ -37,40 +37,58 @@ Team 4: Dynamics (FLEX?)
 ----------
 **What are the key strengths of each person on the team?**
 
-Ben Arno
+**Ben Arno**
+
 C# - 7/10
+
 Unity - 8/10
 
-Qaalid Hashi
+**Qaalid Hashi**
+ 
 C# - 5/10
+
 Unity - 8/10
 
-Miriam Silva
+**Miriam Silva**
+
 C# - 7/10
+
 Unity - 7/10
 
-Joel Connell
+**Joel Connell**
+
 C# - 6/10
+
 Unity - 10/10
 
-Steven Boston
+**Steven Boston**
+
 C# - 10/10
+
 Unity - 7/10
 
-Jona Brown 
+**Jona Brown**
+
 C# - 10/10
+
 Unity - 8/10
 
-Benjamin Ibarra 
+**Benjamin Ibarra**
+
 C# - 10/10
+
 Unity - 8/10
 
-Charles Bofferding
+**Charles Bofferding**
+
 C# - 10/10
+
 Unity - 7/10
 
-Joshua Haddock
+**Joshua Haddock**
+
 C# -
+
 Unity - 
 
 ---------
