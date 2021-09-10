@@ -1,6 +1,6 @@
 ## Project Prep # 1
 
-####Group Members:
+**Group Members:**
 
 Ben Arno
 
@@ -35,7 +35,7 @@ Team 3: Enemy/Shop
 Team 4: Dynamics (FLEX?)
 
 ----------
-What are the key strengths of each person on the team?
+**What are the key strengths of each person on the team?**
 
 Ben Arno
 C# - 7/10
