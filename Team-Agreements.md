@@ -26,10 +26,10 @@ Jona Brown
 Team 1: Combat Engine 
 - Jona
 - Chaz
-- 
+- Ben A.
 
 Team 2: Scene Development
-- Ben (Flex)
+- Ben I. (Flex)
 - Q
 - Joshua
 
