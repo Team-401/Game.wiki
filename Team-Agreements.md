@@ -92,9 +92,9 @@ Unity - 7/10
 
 **Joshua Haddock**
 
-C# -
+C# - 8/10
 
-Unity - 
+Unity - 6/10
 
 ---------
 **How can you best utilize these strengths? In which professional competencies do you each want to develop greater strength?**
